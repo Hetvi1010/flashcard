@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flashcard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">Flashcard</div>
+  <div class="mode-switch">
+    <button class="active">Study Mode</button>
+    <button>All Cards</button>
+  </div>
+</header>
+
+<main class="layout">
+
+  <section class="flashcard-section">
+
+    <div class="top-controls">
+      <select>
+        <option>All Categories</option>
+      </select>
+
+      <label class="checkbox">
+        <input type="checkbox">
+        Hide Mastered
+      </label>
+
+      <button class="outline">Shuffle</button>
+    </div>
+
+    <div class="flashcard">
+      <span class="category">Web Development</span>
+      <h2>What does HTML stand for?</h2>
+      <p class="hint">Click to reveal answer</p>
+      <div class="progress">
+        <span></span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="primary">I Know This</button>
+      <button class="outline">Reset Progress</button>
+    </div>
+
+    <div class="navigation">
+      <button class="outline">Previous</button>
+      <span>Card 1 of 40</span>
+      <button class="outline">Next</button>
+    </div>
+
+  </section>
+
+  <aside class="stats">
+    <h3>Study Statistics</h3>
+
+    <div class="stat-card">
+      <div class="stat-text">
+        <p>Total Cards</p>
+        <h2>40</h2>
+      </div>
+      <div class="stat-bar blue"></div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-text">
+        <p>Mastered</p>
+        <h2>11</h2>
+      </div>
+      <div class="stat-bar green"></div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-text">
+        <p>In Progress</p>
+        <h2>21</h2>
+      </div>
+      <div class="stat-bar pink"></div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-text">
+        <p>Not Started</p>
+        <h2>8</h2>
+      </div>
+      <div class="stat-bar purple"></div>
+    </div>
+
+  </aside>
+
+</main>
+
+</body>
+</html>
